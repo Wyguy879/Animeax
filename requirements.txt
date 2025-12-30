@@ -1,0 +1,6 @@
+requests>=2.28
+beautifulsoup4>=4.12
+pandas>=2.0  # optional, for output
+tqdm>=4.66   # progress bar
+
+
